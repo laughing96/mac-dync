@@ -1,0 +1,18 @@
+# Replace these paths with your real directories.
+source_dir = "/Users/dl/Code/mac-file-sync/"
+icloud_dir = "/Users/dl/Library/Mobile Documents/com~apple~CloudDocs/daily"
+
+# Full scan interval in seconds.
+reconcile_interval_secs = 21600
+
+# A file must remain unchanged for this long before copying.
+stable_check_interval_secs = 2
+
+# Delay after filesystem events, to coalesce bursts of writes.
+event_debounce_secs = 2
+
+# Retry delay after a failed copy.
+retry_delay_secs = 10
+
+# Files/directories whose names match these entries are ignored.
+ignore_names = [".DS_Store", ".git", "node_modules", ".venv", "target"]
